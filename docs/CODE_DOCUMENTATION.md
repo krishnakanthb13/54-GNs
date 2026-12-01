@@ -26,7 +26,7 @@ The application is engineered as a zero-build, zero-dependency Progressive Web A
               +-------------------+-------------------+
               |                   |                   |
       assets/js/script.js  assets/css/styles.css    sw.js
-       (State & Logic)     (6 Themes & Layout)  (PWA Cache v13)
+       (State & Logic)     (6 Themes & Layout)  (PWA Cache v16)
               ^
               | Fetch with cache-busting (?t=Date.now())
         maintenance.txt
@@ -77,7 +77,7 @@ The application is engineered as a zero-build, zero-dependency Progressive Web A
 - Behavior: Displays only when the Paid tab is active, ensuring expenses view remains uncluttered.
 - Contents:
   - **Flat 7 Payment Date Notice**: Informs residents that documented payment dates reflect Flat 7 records, while other flats pay around approximate dates.
-  - **Reconciliation Audit**: Discloses single tenant share (`Total Expenses ÷ 8`) against recorded collections and details historical variance reconciliation.
+  - **Reconciliation Audit**: Discloses single tenant share (`Total Expenses ÷ 8`) against recorded collections and details historical variance reconciliation. The note is dated `30 Nov 2026` and shows an aggregate gap badge of `+₹401.5 per tenant` / `₹3,212 overall (×8)`, followed by a month-by-month variance list. The `1 December 2026` ₹500 collection is counted toward Nov 2026 (`₹630+₹500=₹1130` vs `₹1005` share, `+₹125`). Update the note by recomputing all Paid/Expenses totals, keeping historical bullets unchanged, and appending only new months.
 
 ### 2.5 Export & Clipboard Utility
 - **`copyBillsSummary()`**:
@@ -100,7 +100,7 @@ The application is engineered as a zero-build, zero-dependency Progressive Web A
 
 ## 4. Offline & Cache Strategy (`sw.js`)
 
-- **Cache Identifier**: `motor-duty-v15`.
+- **Cache Identifier**: `motor-duty-v16`.
 - **Pre-cached Assets**:
   - Root: `./`, `./index.html`, `./manifest.json`, `./favicon.ico`
   - Core Bundles: `./assets/css/styles.css`, `./assets/js/script.js`

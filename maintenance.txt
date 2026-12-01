@@ -1,5 +1,7 @@
 = Paid =
 
+- 1 December 2026: 500
++ 17 November 2026: 630
 - 31 October 2026: Monthly: 727
 - 29 September 2026: Monthly: 500
 - 4 September 2026: Monthly: 513
@@ -14,7 +16,15 @@
 
 = Expenses =
 
+- December 2026
+
 - November 2026
+House Keeping: 3000
+
+- 17 November 2026
+Check Valve: 740
+Filter: 800
+Sump & Tank Cleaning: 3500
 
 - October 2026
 House Keeping: 3000

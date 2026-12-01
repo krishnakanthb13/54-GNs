@@ -47,6 +47,8 @@ Apartment management in small residential buildings (8 flats) often suffers from
 ### 3.2 Transparent Reconciliation Ledger
 - **No Concealed Adjustments**: When historical bills and collections differ (e.g. slight roundings or one-off reimbursements like motor repairs), traditional ledgers often hide adjustments in confusing balancing items.
 - **Explicit Breakdown**: We surfaced the exact math (`expense ÷ 8`) and itemized discrepancies (e.g., *Sump cleaning ₹500 vs ₹437.50 (+₹62.50)*) directly in the UI. Total transparency builds lasting trust among neighbors.
+- **Aggregate Gap Is Authoritative**: A centered badge reports the overall position across every recorded collection and expense (`+₹401.5 per tenant`, `₹3,212 overall` as of `30 Nov 2026`); the per-month bullets explain known variances but are not a complete ledger.
+- **Chronological Fairness**: Collections are attributed to the billing month they settle rather than the exact calendar date — the `1 December 2026` ₹500 payment is folded into Nov 2026 (`₹630+₹500=₹1130` vs `₹1005` share, `+₹125`) so the monthly comparison reflects what the tenant actually paid for that cycle.
 
 ### 3.3 Visual Distinction: Monthly vs. Additional Expenses
 - **Cognitive Clarity via Color**:

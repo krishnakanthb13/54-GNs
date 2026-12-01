@@ -33,7 +33,7 @@ A minimal, self-contained, high-performance Progressive Web App (PWA) for managi
 - **Expenses View**:
   - Automatically totals each billing period (`- Month Year`) and calculates **Per Flat Share (÷ 8)** with Indian Rupee formatting (`₹`).
   - Monthly headers (e.g. `- August 2026`) show a `📅 Monthly` tag; date headers (e.g. `- 29 July 2026`) show a `⚡ Additional Expense` amber card.
-  - Empty months (e.g. `- November 2026` with no items) render as `No entries` with no totals.
+  - Empty months (e.g. `- December 2026` with no items) render as `No entries` with no totals.
   - Summary card: **Total Expenses**, **Per Flat (÷8)**, **Recorded Cycles** (`X Monthly · Y Additional`).
   - Live search filters by month or utility (e.g. `Electric`, `May`).
 - **Paid View**:
@@ -44,7 +44,7 @@ A minimal, self-contained, high-performance Progressive Web App (PWA) for managi
   - Live search filters by date or type (e.g. `Monthly`, `Drainage`, `July`).
   - **Paid Notes & Disclaimers**: Contextual notes card seamlessly integrated into the Paid page:
     - **Payment Dates Note**: Explains that payment dates are recorded for **Flat 7**, and payment dates for other flats should fall around approximately the same dates.
-    - **Reconciliation Ledger**: Explains that paid amounts represent a single tenant's share (total building expenses ÷ 8) with historical discrepancy audit notes.
+    - **Reconciliation Ledger**: Explains that paid amounts represent a single tenant's share (total building expenses ÷ 8) with historical discrepancy audit notes. Dated `30 Nov 2026`, it shows an aggregate gap of **+₹401.5 per tenant** (**₹3,212 overall**) and a month-by-month variance list, starting with **Nov 2026** `₹630+₹500=₹1130 vs ₹1005 share (+₹125)` — the 1 Dec payment is counted toward Nov.
   - Empty state: `No paid collections recorded yet.`
 - **One-Click Actions**:
   - 📋 **Copy Summary**: active-tab aware — Expenses formats every period with totals for WhatsApp; Paid lists each `✅ date - type: amount` (adding `(Additional)` to `+` lines) plus a total, separate `📅 Monthly:` / `⚡ Additional:` subtotals, and the Flat 7 payment date note.
@@ -141,6 +141,8 @@ Edit [`maintenance.txt`](maintenance.txt) anytime using this format:
 ```text
 = Paid =
 
+- 1 December 2026: 500
++ 17 November 2026: 630
 - 31 October 2026: Monthly: 727
 - 29 September 2026: Monthly: 500
 - 4 September 2026: Monthly: 513
@@ -155,7 +157,15 @@ Edit [`maintenance.txt`](maintenance.txt) anytime using this format:
 
 = Expenses =
 
+- December 2026
+
 - November 2026
+House Keeping: 3000
+
+- 17 November 2026
+Check Valve: 740
+Filter: 800
+Sump & Tank Cleaning: 3500
 
 - October 2026
 House Keeping: 3000

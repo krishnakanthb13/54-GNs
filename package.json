@@ -1,6 +1,6 @@
 {
   "name": "54-gns",
-  "version": "0.1.0",
+  "version": "0.0.23",
   "private": true,
   "description": "54GNs Apartments water motor rotation, maintenance bills, collections and issues tracker",
   "scripts": {

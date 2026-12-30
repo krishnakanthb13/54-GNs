@@ -1,5 +1,6 @@
 = Paid =
 
+- 31 December 2026: 511
 - 1 December 2026: 500
 + 17 November 2026: 630
 - 31 October 2026: Monthly: 727
@@ -16,7 +17,12 @@
 
 = Expenses =
 
+- January 2027
+
 - December 2026
+House Keeping: 3000
+Electricity Bill: 1312
+Motor Switch Repair: 770
 
 - November 2026
 House Keeping: 3000
@@ -91,6 +97,9 @@ Context:
 - Prior communications: Spoke to the children directly and raised it in the building WhatsApp group, but the situation hasn't changed.
 - Action requested: Set clear rules for terrace use (timings, no crackers, no ball games) communicated to all residents, and conduct an inspection of the damage so repairs can be planned (as some issues were informed earlier).
 - Formal escalation: I feel my earlier requests have not been taken seriously in the building, so I’m following up formally with Owner.
+- For more details (See [docs/01_common_roof_disturbance.txt](docs/01_common_roof_disturbance.txt))
+- Follow-up Dates: 25-Dec-26; 10-Nov-26; 31-Oct-26;
+- As Per Law: TN Tenancy Rules (TNRRRLT Act, 2017) TNRRRLT Act Section 21(2)(d): Landlords and tenants must avoid causing nuisance; landlord can enforce house rules on other tenants.
 
 Issue: Drainage Issue in Restroom
 StartDate: 05 October 2026

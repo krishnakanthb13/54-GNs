@@ -1811,6 +1811,17 @@ body {
   color: var(--green);
 }
 
+.issue-context-link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  word-break: break-word;
+}
+
+.issue-context-link:hover {
+  opacity: 0.85;
+}
+
 /* Print Styles */
 @media print {
   body {

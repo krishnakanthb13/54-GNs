@@ -905,6 +905,23 @@ function renderIssueStats(issues) {
   `;
 }
 
+function isSafeLinkUrl(url) {
+  const trimmed = url.trim();
+  if (/(&quot;|&#39;|&lt;|&gt;)/.test(trimmed)) return false;
+  if (/^https?:\/\//i.test(trimmed)) return true;
+  if (/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(trimmed)) return false;
+  if (trimmed.includes('..')) return false;
+  return /^[A-Za-z0-9._\-\/]+(?:#[A-Za-z0-9._\-]*)?$/.test(trimmed);
+}
+
+function formatIssueContextHtml(text) {
+  const escaped = escapeHtml(text);
+  return escaped.replace(/\[([^\]\n]+)\]\(([^)\s]+)\)/g, (match, label, url) => {
+    if (!isSafeLinkUrl(url)) return match;
+    return `<a class="issue-context-link" href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+  });
+}
+
 function renderIssues(filterQuery = '') {
   const container = $('#issuesContent');
   if (!container) return;
@@ -947,7 +964,7 @@ function renderIssues(filterQuery = '') {
         <div class="issue-context-box">
           <span class="issue-context-title">Context & Log Details</span>
           <ul class="issue-context-list">
-            ${issue.context.map(c => `<li class="issue-context-item">${escapeHtml(c)}</li>`).join('')}
+            ${issue.context.map(c => `<li class="issue-context-item">${formatIssueContextHtml(c)}</li>`).join('')}
           </ul>
         </div>
       `

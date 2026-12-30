@@ -1,4 +1,4 @@
-const CACHE = 'motor-duty-v16';
+const CACHE = 'motor-duty-v17';
 const ASSETS = [
   './',
   './index.html',
